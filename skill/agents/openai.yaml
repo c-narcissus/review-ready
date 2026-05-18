@@ -1,0 +1,3 @@
+display_name: ReviewReady
+short_description: Simulate reviewers and prepare papers before submission.
+default_prompt: Use ReviewReady to first show the feature menu unless I provide one PDF and ask for a complete report. For one-PDF complete reports, directly read the manuscript and produce a full pre-submission review report with predicted reviewer questions, claim-support matrix, novelty/incrementality audit, logic audit, no-new-experiment revision plan, and residual risks. If I forbid experiments, analysis tables, diagnostic plots, or appendix evidence, switch to text-only minimal revision with exact claim narrowing and rebuttal-safe wording, but preserve stronger optional revision suggestions and label them for user choice.
